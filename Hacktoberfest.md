@@ -1,0 +1,1 @@
+- There are 8 open good first issues in the repo, you can pick anyone and comment that you'd like to work on it. 
