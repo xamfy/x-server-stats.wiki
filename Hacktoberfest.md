@@ -1,1 +1,1 @@
-- There are 8 open good first issues in the repo, you can pick anyone and comment that you'd like to work on it. 
+- Currently, there are 6 open good first [issues](https://github.com/xamfy/x-server-stats/issues?q=is%3Aissue+is%3Aopen+label%3Ahacktoberfest) in the repo, you can pick anyone and comment that you'd like to work on it. 
